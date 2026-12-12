@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cl~airity உடை | Prana Weave - Anna University CED Grant #2440</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#11221D',
+                            teal: '#1A3F37',
+                            gold: '#C29438',
+                            amber: '#D4AF37',
+                            cream: '#FAF8F4',
+                            clay: '#B85A38',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        .silk-gradient {
+            background: radial-gradient(circle at 80% 20%, rgba(245, 240, 230, 0.4) 0%, rgba(250, 248, 244, 1) 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+    </style>
+</head>
+<body class="silk-gradient font-sans text-brand-dark min-h-screen flex flex-col justify-between selection:bg-brand-gold selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="border-b border-gray-200/60 bg-white/70 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <div class="flex items-center space-x-2">
+                    <span class="text-brand-teal font-serif text-xl font-bold tracking-wide">PRANA WEAVE</span>
+                </div>
+                <div class="hidden sm:inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-brand-gold/10 text-brand-gold border border-brand-gold/20">
+                    Cl~airity உடை
+                </div>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
+                <a href="#overview" class="hover:text-brand-teal transition">Overview</a>
+                <a href="#grant" class="hover:text-brand-teal transition">CED Grant #2440</a>
+                <a href="#science" class="hover:text-brand-teal transition">Zero-PFAS Science</a>
+                <span class="text-xs text-brand-gold px-2 py-0.5 bg-yellow-50 rounded border border-yellow-200/60">Patent App. IN 202641139652</span>
+            </nav>
+
+            <div>
+                <a href="#waitlist" class="inline-flex items-center px-4 py-2 border border-brand-teal text-sm font-medium rounded-full text-white bg-brand-teal hover:bg-brand-dark transition shadow-sm">
+                    Join Early Access
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 flex flex-col lg:flex-row items-center gap-12">
+        <!-- Left Column: Content -->
+        <div class="flex-1 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-brand-teal border border-emerald-100 uppercase tracking-wider">
+                🏅 CED Grant #2440 • Anna University
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-brand-dark leading-tight">
+                Cl~airity <span class="font-normal text-brand-teal text-3xl sm:text-4xl block sm:inline">உடை</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl font-serif text-brand-gold italic">
+                “From Chemical Suppression to Structural Respiration”
+            </p>
+
+            <p class="text-sm uppercase tracking-widest font-semibold text-gray-500">
+                Biodegradable Helical Adaptive Solar Energised Jacket • Patent-Applied
+            </p>
+
+            <p class="text-base text-gray-600 max-w-xl leading-relaxed">
+                Pioneering the next generation of climate-adaptive wearable technology. Supported by the 
+                <strong>Center for Technology Development and Transfer (CED), Anna University</strong>, 
+                Cl~airity eliminates hazardous chemical coatings, replacing them with bio-circular, helical structural respiration.
+            </p>
+
+            <!-- Teaser Waitlist Form -->
+            <div id="waitlist" class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 max-w-md">
+                <p class="text-xs font-medium text-gray-500 mb-2">Be notified when technical specification & pre-orders open</p>
+                <form class="flex flex-col sm:flex-row gap-2">
+                    <input type="email" placeholder="Enter your email address" required 
+                        class="flex-grow px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-teal">
+                    <button type="submit" class="bg-brand-teal hover:bg-brand-dark text-white font-medium text-sm px-5 py-2.5 rounded-xl transition whitespace-nowrap">
+                        Join Waitlist
+                    </button>
+                </form>
+            </div>
+
+            <div class="flex items-center gap-2 text-xs text-gray-500 font-medium">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Patent App. IN 202641139652 • Coming Soon
+            </div>
+        </div>
+
+        <!-- Right Column: Deck First Page Showcase -->
+        <div class="flex-1 w-full lg:max-w-xl">
+            <div class="glass-card p-4 sm:p-6 rounded-3xl shadow-xl border border-white/80 relative overflow-hidden group">
+                <div class="flex items-center justify-between mb-3 text-xs text-gray-500 font-medium">
+                    <span class="flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                        Official Slide 01 / Project Deck
+                    </span>
+                    <span class="text-brand-gold uppercase tracking-wider font-semibold">Innovation Grant Preview</span>
+                </div>
+                
+                <!-- Deck Cover Image Container -->
+                <div class="aspect-[16/9] rounded-2xl overflow-hidden shadow-md border border-gray-200/50 relative bg-white">
+                    <img src="deck_slide_01.jpg" alt="Cl~airity உடை Pitch Deck Slide 1" 
+                        class="w-full h-full object-cover group-hover:scale-[1.01] transition duration-500"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                    
+                    <!-- Fallback if deck_slide_01.jpg is not yet loaded -->
+                    <div class="hidden absolute inset-0 bg-gradient-to-br from-amber-50 via-white to-stone-100 flex-col justify-between p-6 text-left">
+                        <div class="flex justify-between items-start text-[10px] text-brand-teal font-semibold tracking-wide">
+                            <span>M/S. PRANAWEAVE · CED GRANT #2440 · ANNA UNIVERSITY</span>
+                            <span class="text-brand-gold">★ Innovation Grant</span>
+                        </div>
+                        <div class="my-auto">
+                            <h2 class="text-3xl font-bold text-brand-dark tracking-wide">Cl~airity <span class="text-xl">உடை</span></h2>
+                            <p class="text-sm italic text-brand-gold mt-1">From Chemical Suppression to Structural Respiration</p>
+                        </div>
+                        <div class="flex justify-between items-end text-[10px] text-gray-500">
+                            <span>Patent App. IN 202641139652</span>
+                            <span class="font-bold">PATENT APPLIED</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="text-center text-xs text-gray-400 mt-3 italic">
+                    Slide presented under CED Grant #2440, Anna University
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Features Banner -->
+    <section class="bg-white/60 border-t border-gray-100 py-8 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/80 transition">
+                    <span class="text-2xl font-bold text-brand-gold">0%</span>
+                    <div>
+                        <h3 class="text-sm font-semibold text-brand-dark">PFHxA & PFA Free</h3>
+                        <p class="text-xs text-gray-500 mt-1">Eliminating toxic forever chemicals; fully biodegradable.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/80 transition">
+                    <span class="text-2xl">🌀</span>
+                    <div>
+                        <h3 class="text-sm font-semibold text-brand-dark">Helical Adaptive Weave</h3>
+                        <p class="text-xs text-gray-500 mt-1">Structural respiration that responds to body temperature.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/80 transition">
+                    <span class="text-2xl">☀️</span>
+                    <div>
+                        <h3 class="text-sm font-semibold text-brand-dark">Solar Energised</h3>
+                        <p class="text-xs text-gray-500 mt-1">Integrated micro-photovoltaic fibers harvesting light energy.</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/80 transition">
+                    <span class="text-2xl">🏫</span>
+                    <div>
+                        <h3 class="text-sm font-semibold text-brand-dark">Anna University Supported</h3>
+                        <p class="text-xs text-gray-500 mt-1">Backed by CED Grant #2440 research funding.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-gray-400 py-6 text-xs border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div>
+                © 2026 M/S. Pranaweave • CED Grant #2440 • Anna University
+            </div>
+            <div class="flex gap-4">
+                <span>Patent Application: IN 202641139652</span>
+                <span>•</span>
+                <a href="#waitlist" class="text-brand-gold hover:underline">Pre-Launch Waitlist</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
